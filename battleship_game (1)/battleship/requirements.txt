@@ -1,0 +1,3 @@
+pygame>=2.1.0
+numpy>=1.23.0        # optional — used only for sound synthesis
+pyinstaller>=5.13.0  # optional — needed only to build .exe
